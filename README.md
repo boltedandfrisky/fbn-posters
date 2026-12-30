@@ -15,6 +15,7 @@ The posters hanging in the Frankie Broadcast Network world. The world loads them
 | File | Where it hangs |
 |---|---|
 | `poster1.png` to `poster7.png` | Hall of Fame wall in the lobby, left to right |
-| `borkarmy.png` | Frankie's recruiting posters, in the lobby and outside by the terrace. This one is 1284 x 2048 with a see-through top, so the hat pops out of the frame |
+| `borkarmy.png` | Bork Army recruiting posters, outside by the terrace and in Nutsie's office |
+| `unclesam.png` | Uncle Sam Frankie, in the lobby. This one is 1284 x 2048 with a see-through top, so the hat pops out of the frame |
 
 Artwork belongs to boltedandfrisky.
